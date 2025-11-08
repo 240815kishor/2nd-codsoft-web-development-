@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Portfolio - K. Kishor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #fafafa;
+        }
+
+        header {
+            background: #3a3a3a;
+            color: #fff;
+            padding-bottom: 30px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .intro h1 {
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        .intro p {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+
+        .hire-btn {
+            background: #4285f4;
+            color: #fff;
+            border: none;
+            padding: 10px 28px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        section {
+            background: #fff;
+            margin: 30px auto;
+            padding: 25px 40px;
+            border-radius: 8px;
+            max-width: 800px;
+            box-shadow: 0 0 14px rgba(120,120,120,0.08);
+        }
+
+        .profile-img {
+            width: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 16px auto;
+        }
+
+        .download-btn {
+            display: inline-block;
+            margin-top: 16px;
+            background: #4285f4;
+            color: #fff;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 28px;
+        }
+
+        .project img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 30px;
+            letter-spacing: 1px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">Online Portfolio</div>
+            <nav>
+                <a href="#about">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#resume">Resume</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <div class="intro">
+            <h1>K. Kishor</h1>
+            <p>Hi, I am a Professional Developer and ICT Degree holder. I don’t have experience in 
+               the IT Sector yet, but I’ve worked as an ICT Lecturer and am passionate about technology and innovation.</p>
+            <button class="hire-btn">Hire Me</button>
+        </div>
+    </header>
+
+    <section id="about">
+        <img src="C:\Users\Kishor\Desktop\codsoft\Screenshot 2025-11-07 083950.png" 
+             alt="Profile Photo" class="profile-img">
+        <h2>About Me</h2>
+        <p>I am a Developer blending technical expertise with creativity to 
+           design and deliver impactful solutions for users and businesses.</p>
+        <p>Software Developers use programming languages and tools to write, edit, maintain, 
+           and test computer software for a variety of applications.</p>
+        <a href="resume.pdf" id="resume" class="download-btn">Download Resume</a>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Web Development</li>
+            <li>JavaScript</li>
+            <li>HTML, CSS</li>
+            <li>React</li>
+            <li>Python</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> kishornagaraju30@gmail.com</p>
+        <p><strong>Phone:</strong> +91 7708600313</p>
+    </section>
+
+    <footer>
+        &copy; 2025 K. Kishor. All rights reserved.
+    </footer>
+</body>
+</html>
